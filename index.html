@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#17251b">
+  <title>Wildlands Hunter — Field Journal</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="game"></div>
+  <div class="topbar">
+    <div class="brand"><span class="brand-mark">W</span><div><strong>WILDLANDS</strong><small>FIELD JOURNAL</small></div></div>
+    <div class="status"><span class="sun">☀</span><span id="time-label">07:30 AM</span><span class="status-dot"></span><span>FIELD DAY 01</span></div>
+  </div>
+  <section class="mission">
+    <div class="eyebrow">ACTIVE FIELD TASK</div>
+    <h1>Find the forest deer</h1>
+    <p>Follow the trail and photograph a deer from a respectful distance.</p>
+    <div class="progress-row"><span id="task-state">Trail not found</span><span id="distance-label">—</span></div>
+    <div class="progress-track"><div id="progress-fill"></div></div>
+  </section>
+  <div class="compass"><span>N</span><div class="needle"></div></div>
+  <div class="hint" id="hint">Explore the clearing to find tracks.</div>
+  <div class="bottom-ui">
+    <div class="joystick" id="joystick"><div class="stick" id="stick"></div></div>
+    <div class="actions">
+      <button id="photo-btn" class="action-btn" aria-label="Take wildlife photo"><span>◎</span><small>PHOTO</small></button>
+      <button id="track-btn" class="action-btn secondary" aria-label="Inspect tracks"><span>⌕</span><small>TRACK</small></button>
+    </div>
+  </div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <div id="complete" class="complete hidden">
+    <div class="complete-card"><div class="complete-icon">✦</div><div class="eyebrow">FIELD TASK COMPLETE</div><h2>Wildlife documented</h2><p>You found and photographed the deer without disturbing its habitat.</p><button id="continue-btn">CONTINUE EXPLORING</button></div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
